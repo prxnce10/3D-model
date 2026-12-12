@@ -1,0 +1,8 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#05080f;font-family:Segoe UI,Arial,sans-serif;color:#dfeaff}
+#app{position:fixed;inset:0}
+#panel{position:fixed;left:16px;top:16px;width:210px;padding:16px;border-radius:16px;background:rgba(10,18,32,.62);backdrop-filter:blur(14px);border:1px solid rgba(90,180,255,.35);box-shadow:0 0 30px rgba(40,140,255,.25)}
+h1{margin:0;font-size:20px;letter-spacing:3px;font-weight:300}h1 b{color:#4ad8ff}small{opacity:.6;letter-spacing:2px;font-size:10px}
+.g{display:grid;gap:6px;margin-top:12px}button{background:rgba(40,100,180,.25);color:#dfeaff;border:1px solid rgba(90,180,255,.3);border-radius:8px;padding:8px;cursor:pointer;font-size:13px;transition:.2s}
+button:hover,button.on{background:rgba(60,170,255,.55);box-shadow:0 0 12px rgba(74,216,255,.5)}
+.v{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:12px}
+#info{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);padding:8px 18px;border-radius:20px;background:rgba(10,18,32,.6);font-size:13px;letter-spacing:1px;border:1px solid rgba(90,180,255,.3)}
