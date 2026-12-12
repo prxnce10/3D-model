@@ -1,0 +1,12 @@
+[build]
+  publish = "files"
+
+[[redirects]]
+  from = "/files/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/files/index.html"
+  to = "/"
+  status = 301
